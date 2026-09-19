@@ -1,0 +1,67 @@
+[
+  {
+    "timestamp": "2026-09-11T14:45:24.830693",
+    "target": "target-app",
+    "fault_type": "crash",
+    "baseline_latency_ms": 17.84,
+    "recovered": true,
+    "recovery_time_seconds": 0.51,
+    "initial_restarts": 13,
+    "final_restarts": 13,
+    "restart_delta": 0,
+    "polls_taken": 1,
+    "final_health_status": "healthy"
+  },
+  {
+    "timestamp": "2026-09-11T14:45:31.145992",
+    "target": "target-app",
+    "fault_type": "memory",
+    "baseline_latency_ms": 13.18,
+    "recovered": true,
+    "recovery_time_seconds": 1.08,
+    "initial_restarts": 13,
+    "final_restarts": 18,
+    "restart_delta": 5,
+    "polls_taken": 5,
+    "final_health_status": "healthy"
+  },
+  {
+    "timestamp": "2026-09-11T14:45:44.449455",
+    "target": "target-app",
+    "fault_type": "latency",
+    "baseline_latency_ms": 12.97,
+    "recovered": true,
+    "recovery_time_seconds": 0.5,
+    "initial_restarts": 18,
+    "final_restarts": 18,
+    "restart_delta": 0,
+    "polls_taken": 4,
+    "final_health_status": "healthy"
+  },
+  {
+    "timestamp": "2026-09-11T15:00:21.602272",
+    "target": "target-app",
+    "fault_type": "crash",
+    "baseline_latency_ms": 26.52,
+    "recovered": true,
+    "recovery_time_seconds": 0.51,
+    "initial_restarts": 18,
+    "final_restarts": 18,
+    "restart_delta": 0,
+    "polls_taken": 1,
+    "final_health_status": "healthy"
+  },
+  {
+    "timestamp": "2026-09-11T15:05:49.176267",
+    "target": "target-app",
+    "fault_type": "crash",
+    "baseline_latency_ms": 13.84,
+    "recovered": true,
+    "recovery_time_seconds": 0.51,
+    "initial_restarts": 18,
+    "final_restarts": 18,
+    "restart_delta": 0,
+    "polls_taken": 1,
+    "final_health_status": "healthy"
+  }
+]
